@@ -1,0 +1,11 @@
+{
+  "id": "weather_events",
+  "name": "Weather & Creature Events",
+  "author": "swqolsuite2 / StormFabric port",
+  "version": "1.0.0",
+  "description": "Triggers the game's built-in spawn actions for Tornado, Meteor, Whirlpool, Megalodon, and Kraken ~1km ahead of your camera. Single-player only. Requires Pause Scene.",
+  "main": "sf_weather_events.dll",
+  "dependencies": ["pause_simulation"],
+  "native_deps": [],
+  "enabled_by_default": true
+}

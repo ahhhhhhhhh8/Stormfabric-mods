@@ -1,0 +1,11 @@
+{
+  "id": "slider_multiplier",
+  "name": "Slider Max Multiplier",
+  "author": "swqolsuite2 / StormFabric port",
+  "version": "1.0.0",
+  "description": "Multiplies the maximum of standard in-game sliders so they can go past their normal limit.",
+  "main": "sf_slider_multiplier.dll",
+  "dependencies": [],
+  "native_deps": [],
+  "enabled_by_default": true
+}

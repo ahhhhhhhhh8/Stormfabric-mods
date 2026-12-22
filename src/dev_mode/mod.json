@@ -1,0 +1,11 @@
+{
+  "id": "dev_mode",
+  "name": "Dev Mode",
+  "author": "swqolsuite2 / StormFabric port",
+  "version": "1.0.0",
+  "description": "Enables developer tools on the main menu (reload main menu to apply).",
+  "main": "sf_dev_mode.dll",
+  "dependencies": [],
+  "native_deps": [],
+  "enabled_by_default": true
+}

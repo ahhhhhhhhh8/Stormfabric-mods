@@ -1,0 +1,11 @@
+{
+  "id": "pause_simulation",
+  "name": "Pause Scene",
+  "author": "swqolsuite2 / StormFabric port",
+  "version": "1.0.0",
+  "description": "Freezes the whole scene using the game's own debug \"scene paused\" event. Noclip keeps working while paused. Single-player only. Also provides the shared UI event queue hook for Weather Events.",
+  "main": "sf_pause_simulation.dll",
+  "dependencies": [],
+  "native_deps": [],
+  "enabled_by_default": true
+}

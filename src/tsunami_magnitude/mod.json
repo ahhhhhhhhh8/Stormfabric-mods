@@ -1,0 +1,11 @@
+{
+  "id": "tsunami_magnitude",
+  "name": "Tsunami Magnitude Multiplier",
+  "author": "swqolsuite2 / StormFabric port",
+  "version": "1.0.0",
+  "description": "Multiplies the magnitude, scale cap, and ramp speed of tsunamis spawned via spawnTsunami.",
+  "main": "sf_tsunami_magnitude.dll",
+  "dependencies": [],
+  "native_deps": [],
+  "enabled_by_default": true
+}

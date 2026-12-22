@@ -1,0 +1,11 @@
+{
+  "id": "editor_camera_speed",
+  "name": "Editor Camera Speed",
+  "author": "swqolsuite2 / StormFabric port",
+  "version": "1.0.0",
+  "description": "Customizes base editor camera speed and Shift/Ctrl multipliers.",
+  "main": "sf_editor_camera_speed.dll",
+  "dependencies": [],
+  "native_deps": [],
+  "enabled_by_default": true
+}

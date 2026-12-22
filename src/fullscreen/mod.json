@@ -1,0 +1,11 @@
+{
+  "id": "fullscreen",
+  "name": "Fullscreen Tweaks",
+  "author": "swqolsuite2 / StormFabric port",
+  "version": "1.0.0",
+  "description": "Disables minimize-on-focus-loss/topmost and forces borderless fullscreen.",
+  "main": "sf_fullscreen.dll",
+  "dependencies": [],
+  "native_deps": [],
+  "enabled_by_default": true
+}

@@ -1,0 +1,11 @@
+{
+  "id": "fast_loading_animations",
+  "name": "Fast Loading Animations",
+  "author": "swqolsuite2 / StormFabric port",
+  "version": "1.0.0",
+  "description": "Speeds up the main menu loading fade and skips the loading finish bar animation.",
+  "main": "sf_fast_loading_animations.dll",
+  "dependencies": [],
+  "native_deps": [],
+  "enabled_by_default": true
+}

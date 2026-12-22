@@ -1,0 +1,11 @@
+{
+  "id": "debug_physics_cycle",
+  "name": "Full F2 Debug Overlay Cycle",
+  "author": "swqolsuite2 / StormFabric port",
+  "version": "1.0.0",
+  "description": "Restores F2 cycling through all 4 debug overlays (off, vehicle physics, buoyancy mesh, buoyancy volume).",
+  "main": "sf_debug_physics_cycle.dll",
+  "dependencies": [],
+  "native_deps": [],
+  "enabled_by_default": true
+}

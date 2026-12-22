@@ -1,0 +1,28 @@
+# Build outputs
+build/
+bin/
+out/
+*.dll
+*.obj
+*.exp
+*.lib
+*.pdb
+*.ilk
+*.idb
+*.manifest
+
+# Local / private mods excluded from this repo
+src/editor_rotation_rings/
+
+# Logs, IDE, and temp files
+*.log
+*.tmp
+*.bak
+.vs/
+.vscode/
+.idea/
+.env
+.env.*
+*.pem
+*.key
+*.patch

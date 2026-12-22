@@ -1,0 +1,11 @@
+{
+  "id": "creature_zone_bypass",
+  "name": "Megalodon/Kraken Spawn At You",
+  "author": "swqolsuite2 / StormFabric port",
+  "version": "1.0.0",
+  "description": "Makes megalodon and kraken spawns bypass encounter zone checks and spawn at your position.",
+  "main": "sf_creature_zone_bypass.dll",
+  "dependencies": [],
+  "native_deps": [],
+  "enabled_by_default": true
+}

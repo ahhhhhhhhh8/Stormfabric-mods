@@ -1,0 +1,11 @@
+{
+  "id": "freecam",
+  "name": "Freecam",
+  "author": "swqolsuite2 / StormFabric port",
+  "version": "1.0.0",
+  "description": "Fly the camera in noclip without moving or resetting your character.",
+  "main": "sf_freecam.dll",
+  "dependencies": [],
+  "native_deps": [],
+  "enabled_by_default": true
+}

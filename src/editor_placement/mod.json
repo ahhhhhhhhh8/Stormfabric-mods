@@ -1,0 +1,11 @@
+{
+  "id": "editor_placement",
+  "name": "Editor Placement",
+  "author": "swqolsuite2 / StormFabric port",
+  "version": "1.0.0",
+  "description": "Optionally disable placement support checks and subgrid merge checks in the editor.",
+  "main": "sf_editor_placement.dll",
+  "dependencies": [],
+  "native_deps": [],
+  "enabled_by_default": true
+}
