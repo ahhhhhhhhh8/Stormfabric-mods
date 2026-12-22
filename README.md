@@ -3,7 +3,7 @@
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
 [![Platform: Windows x64](https://img.shields.io/badge/Platform-Windows%20x64-blue.svg)](https://github.com/ahhhhhhhhh8/stormfabric-mods)
 
-A collection of **20 native C++ QoL mods** for **Stormworks: Build and Rescue** built for [StormFabric-redux](https://github.com/ahhhhhhhhh8/StormFabric-redux), ported from `swqolsuite2` with native **Mod Settings** controls and no Dear ImGui dependency.
+A collection of **20 native C++ QoL mods** for **Stormworks: Build and Rescue** built for [StormFabric-redux](https://github.com/ahhhhhhhhh8/StormFabric-redux), some ported from [swqolsuite](https://github.com/HvTcCore/swQolSuite) with native **Mod Settings** controls and no Dear ImGui dependency.
 
 Each mod compiles to its own standalone folder (`mod.json` + `sf_<id>.dll`, prefixed to avoid Windows System32 DLL name collisions) and resolves game sites at runtime via signatures instead of hardcoded addresses.
 
