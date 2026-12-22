@@ -57,4 +57,4 @@ Compiled mods are written to `build\<mod_id>\` with `mod.json` and `sf_<mod_id>.
 
 - **Disclaimer**: Not affiliated with, endorsed by, or sponsored by Geometa. "Stormworks: Build and Rescue" is a trademark of Geometa.
 - **License**: Released under the **[GNU General Public License v3.0](LICENSE)** (GPLv3).
-- **Upstream Attribution**: Some of these tweaks are ported from `swqolsuite`, Copyright (c) 2024 David Mahany, dual-licensed under MIT and Apache-2.0. The original notices are preserved in [`LICENSE-UPSTREAM-MIT`](LICENSE-UPSTREAM-MIT) and [`LICENSE-UPSTREAM-APACHE`](LICENSE-UPSTREAM-APACHE).
+- **Upstream Attribution**: Some of these tweaks are ported from `[swqolsuite](https://github.com/HvTcCore/swQolSuite)`, Copyright (c) 2024 David Mahany and swqolsuite maintainers, dual-licensed under MIT and Apache-2.0. The original notices are preserved in [`LICENSE-UPSTREAM-MIT`](LICENSE-UPSTREAM-MIT) and [`LICENSE-UPSTREAM-APACHE`](LICENSE-UPSTREAM-APACHE).
