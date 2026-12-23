@@ -1,0 +1,12 @@
+{
+  "id": "no_overlays",
+  "name": "No Overlays",
+  "author": "ahhhhhhhhh8",
+  "version": "1.0.1",
+  "description": "Removes the grayscale low-health overlay and radiation overlay. Individual toggles for each effect.",
+  "license": "GPL-3.0-only",
+  "main": "sf_no_overlays.dll",
+  "dependencies": [],
+  "native_deps": [],
+  "enabled_by_default": true
+}

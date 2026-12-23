@@ -1,5 +1,8 @@
+// SPDX-License-Identifier: Apache-2.0 OR MIT
+// Copyright (C) 2026 ahhhhhhhhh8
+//
 #pragma once
-// Shared helper for StormFabric ports of swqolsuite2 tweaks.
+// Shared helper for StormFabric ports of swqolsuite tweaks.
 // Uses only StormFabric's public SDK (SwNativeApi + SwSettingsApi).
 // Zero hardcoded game addresses or struct offsets.
 

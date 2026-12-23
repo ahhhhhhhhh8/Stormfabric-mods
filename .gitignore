@@ -1,5 +1,6 @@
 # Build outputs
 build/
+release/
 bin/
 out/
 *.dll
@@ -10,9 +11,11 @@ out/
 *.ilk
 *.idb
 *.manifest
+tools/
 
-# Local / private mods excluded from this repo
-src/editor_rotation_rings/
+# Python
+__pycache__/
+*.pyc
 
 # Logs, IDE, and temp files
 *.log

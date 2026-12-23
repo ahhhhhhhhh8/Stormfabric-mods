@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: GPL-3.0-only
+// Copyright (C) 2026 ahhhhhhhhh8
+//
 // Port of swqolsuite2/src/tweaks/pause_simulation.rs for StormFabric.
 //
 // Hooks the UI manager per-frame update function (via SwNativeApi::hookInline)

@@ -1,9 +1,10 @@
 {
   "id": "microcontroller_size",
   "name": "Unlock Microcontroller Size",
-  "author": "swqolsuite2 / StormFabric port",
+  "author": "ahhhhhhhhh8 (port of HvTcCore/swQolSuite)",
   "version": "1.0.0",
   "description": "Raises the width/length size slider bounds in the microcontroller editor (vanilla is 1..6).",
+  "license": "Apache-2.0 OR MIT",
   "main": "sf_microcontroller_size.dll",
   "dependencies": [],
   "native_deps": [],

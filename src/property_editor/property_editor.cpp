@@ -1,3 +1,9 @@
+// SPDX-License-Identifier: Apache-2.0 OR MIT
+// Ported from https://github.com/HvTcCore/swQolSuite (src/tweaks/property_editor.rs)
+// Upstream: Copyright (c) 2024 David Mahany and swQolSuite contributors
+// StormFabric port: Copyright (C) 2026 ahhhhhhhhh8
+// License texts: LICENSE-UPSTREAM-APACHE (Apache-2.0) and LICENSE-UPSTREAM-MIT (MIT)
+//
 // Port of swqolsuite2/src/tweaks/property_editor.rs (SWRIPE - Illegal Property Editor)
 // for StormFabric.
 //
@@ -404,7 +410,7 @@ constexpr int kPanelW = 460;
 constexpr int kPanelH = 436;
 constexpr int kTitleH = 28;
 swqol_ui::Canvas g_canvas;
-std::atomic<bool> g_panelVisible{true};
+std::atomic<bool> g_panelVisible{false};
 bool g_dirty = true;
 float g_panelX = 460.0f;
 float g_panelY = 120.0f;

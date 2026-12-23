@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: GPL-3.0-only
+// Copyright (C) 2026 ahhhhhhhhh8
+//
 #include "swqol_common.h"
 
 #include <windows.h>

@@ -1,9 +1,10 @@
 {
   "id": "map_lag",
   "name": "Map Lag Fix",
-  "author": "swqolsuite2 / StormFabric port",
+  "author": "ahhhhhhhhh8 (port of HvTcCore/swQolSuite)",
   "version": "1.0.0",
   "description": "Reduces or removes the artificial Sleep(10) delay in map screen rendering.",
+  "license": "Apache-2.0 OR MIT",
   "main": "sf_map_lag.dll",
   "dependencies": [],
   "native_deps": [],

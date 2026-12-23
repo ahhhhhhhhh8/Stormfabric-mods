@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: GPL-3.0-only
+// Copyright (C) 2026 ahhhhhhhhh8
+//
 #pragma once
 // Shared service interface published by pause_simulation and consumed by weather_events.
 // Lets both mods share a single inline hook on the UI manager per-frame update function.

@@ -1,3 +1,9 @@
+// SPDX-License-Identifier: Apache-2.0 OR MIT
+// Ported from https://github.com/HvTcCore/swQolSuite (src/tweaks/editor_placement.rs)
+// Upstream: Copyright (c) 2024 David Mahany and swQolSuite contributors
+// StormFabric port: Copyright (C) 2026 ahhhhhhhhh8
+// License texts: LICENSE-UPSTREAM-APACHE (Apache-2.0) and LICENSE-UPSTREAM-MIT (MIT)
+//
 #include "swqol_common.h"
 
 static const SwModHost* g_host = nullptr;

@@ -1,9 +1,10 @@
 {
   "id": "logic_tick",
   "name": "Custom Logic Tick Rate",
-  "author": "swqolsuite2 / StormFabric port",
+  "author": "ahhhhhhhhh8",
   "version": "1.0.0",
   "description": "Lets you change the minimum interval between logic ticks (vanilla is 16 ms).",
+  "license": "GPL-3.0-only",
   "main": "sf_logic_tick.dll",
   "dependencies": [],
   "native_deps": [],

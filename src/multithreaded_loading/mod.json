@@ -1,9 +1,10 @@
 {
   "id": "multithreaded_loading",
   "name": "Multithreaded Loading",
-  "author": "swqolsuite2 / StormFabric port",
+  "author": "ahhhhhhhhh8 (port of HvTcCore/swQolSuite)",
   "version": "1.0.0",
   "description": "Splits asset loading into a separate thread to reduce world load times. Experimental.",
+  "license": "Apache-2.0 OR MIT",
   "main": "sf_multithreaded_loading.dll",
   "dependencies": [],
   "native_deps": [],

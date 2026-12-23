@@ -1,9 +1,10 @@
 {
   "id": "dev_mode",
   "name": "Dev Mode",
-  "author": "swqolsuite2 / StormFabric port",
+  "author": "ahhhhhhhhh8 (port of HvTcCore/swQolSuite)",
   "version": "1.0.0",
   "description": "Enables developer tools on the main menu (reload main menu to apply).",
+  "license": "Apache-2.0 OR MIT",
   "main": "sf_dev_mode.dll",
   "dependencies": [],
   "native_deps": [],

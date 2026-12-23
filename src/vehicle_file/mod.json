@@ -1,0 +1,12 @@
+{
+  "id": "vehicle_file",
+  "name": "Vehicle File Loader",
+  "author": "ahhhhhhhhh8 (port of CircuitButKerbin/sw-qol-suite)",
+  "version": "1.0.0",
+  "description": "Load or import a vehicle .xml from anywhere on disk directly into the workbench or selection tool. Toggle floating buttons with F7.",
+  "license": "Apache-2.0 OR MIT",
+  "main": "sf_vehicle_file.dll",
+  "dependencies": ["editor_hooks"],
+  "native_deps": [],
+  "enabled_by_default": true
+}

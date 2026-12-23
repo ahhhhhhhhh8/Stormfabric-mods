@@ -1,11 +1,12 @@
 {
   "id": "transform_edit",
   "name": "Placement Transform Editor",
-  "author": "swqolsuite2 / StormFabric port",
+  "author": "ahhhhhhhhh8 (port of HvTcCore/swQolSuite)",
   "version": "1.0.0",
   "description": "Floating in-editor 3x3 rotation matrix panel (toggle with F8). Supports typing, -/+ buttons, Numpad 1-9 (Alt to decrement), Numpad 0 reset, and Shift+Ctrl+Click eyedrop.",
+  "license": "Apache-2.0 OR MIT",
   "main": "sf_transform_edit.dll",
-  "dependencies": [],
+  "dependencies": ["editor_hooks"],
   "native_deps": [],
   "enabled_by_default": true
 }

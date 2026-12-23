@@ -1,0 +1,12 @@
+{
+  "id": "mirror_fix",
+  "name": "Mirror Fix",
+  "author": "ahhhhhhhhh8 (port of CircuitButKerbin/sw-qol-suite)",
+  "version": "1.0.0",
+  "description": "Fixes symmetry placement and selection tool mirroring for XML-edited (skewed) components so they flip properly along the world axis.",
+  "license": "Apache-2.0 OR MIT",
+  "main": "sf_mirror_fix.dll",
+  "dependencies": [],
+  "native_deps": [],
+  "enabled_by_default": true
+}

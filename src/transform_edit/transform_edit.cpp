@@ -1,3 +1,9 @@
+// SPDX-License-Identifier: Apache-2.0 OR MIT
+// Ported from https://github.com/HvTcCore/swQolSuite (src/tweaks/transform_edit.rs)
+// Upstream: Copyright (c) 2024 David Mahany and swQolSuite contributors
+// StormFabric port: Copyright (C) 2026 ahhhhhhhhh8
+// License texts: LICENSE-UPSTREAM-APACHE (Apache-2.0) and LICENSE-UPSTREAM-MIT (MIT)
+//
 // Port of swqolsuite2/src/tweaks/transform_edit.rs for StormFabric.
 //
 // Uses a floating in-editor overlay built with StormFabric's SwImageApi
@@ -12,6 +18,7 @@
 //   - Shift+Ctrl+Click (when enabled) copies a block's transform matrix & flip variant
 
 #include "swqol_common.h"
+#include "swqol_editor_hooks.h"
 #include "swqol_panel.h"
 
 #include <atomic>
@@ -33,16 +40,16 @@ using EditorDtorFn = uintptr_t(__fastcall*)(uintptr_t, uint32_t);
 using SetPlacingFn = void(__fastcall*)(uintptr_t editor, void* componentType);
 
 const SwModHost* g_host = nullptr;
+const SwEditorHooksApi* g_edHooks = nullptr;
 SwHandle g_page = 0;
 SwHandle g_hookUpdateQuat = 0;
-SwHandle g_hookEditorDtor = 0;
+SwHandle g_cbEditorDtor = 0;
 SwHandle g_image = 0;
 SwHandle g_toggleAction = 0;
 SwHandle g_eventSub = 0;
 SwHandle g_tickTask = 0;
 
 UpdateQuatFn g_origUpdateQuat = nullptr;
-EditorDtorFn g_origEditorDtor = nullptr;
 SetPlacingFn g_setPlacingFn = nullptr;
 
 void* g_updateQuatRelay = nullptr;
@@ -55,7 +62,7 @@ swqol::PatchSite g_ctrlClickPatch;
 
 std::atomic<bool> g_enabled{true};
 std::atomic<bool> g_shiftCopy{true};
-std::atomic<bool> g_panelVisible{true};
+std::atomic<bool> g_panelVisible{false};
 std::atomic<bool> g_slerpDisabled{false};
 std::atomic<bool> g_pendingApply{false};
 std::atomic<Transform*> g_transform{nullptr};
@@ -171,13 +178,9 @@ void __fastcall UpdateQuatHook(Transform* tr) {
     g_transform.store(tr, std::memory_order_release);
 }
 
-uintptr_t __fastcall EditorDtorHook(uintptr_t editor, uint32_t flags) {
+void EditorDtorCb(uintptr_t, void*) {
     g_transform.store(nullptr, std::memory_order_release);
     g_pendingApply.store(false, std::memory_order_release);
-    const uintptr_t res = g_origEditorDtor(editor, flags);
-    g_transform.store(nullptr, std::memory_order_release);
-    g_pendingApply.store(false, std::memory_order_release);
-    return res;
 }
 
 void __cdecl CtrlClickCallback(uintptr_t component, uintptr_t editor) {
@@ -611,30 +614,7 @@ SW_MOD_EXPORT bool SwModInit(const SwModHost* host) {
     uint8_t* updateQuatAddr = swqol::FindSig(host, kUpdateQuatBytes, kUpdateQuatMask, "update_quaternion");
     if (!updateQuatAddr) return false;
 
-    static const uint8_t kDtorNewBytes[] = {
-        0x48, 0x89, 0x5C, 0x24, 0x08,
-        0x57,
-        0x48, 0x83, 0xEC, 0x20,
-        0x8B, 0xDA,
-        0x48, 0x8B, 0xF9,
-        0xE8, 0x00, 0x00, 0x00, 0x00,
-        0xF6, 0xC3, 0x01,
-        0x74, 0x00,
-        0xBA, 0x30, 0x9D, 0x00, 0x00
-    };
-    static const uint8_t kDtorNewMask[] = {
-        0xFF, 0xFF, 0xFF, 0xFF, 0xFF,
-        0xFF,
-        0xFF, 0xFF, 0xFF, 0xFF,
-        0xFF, 0xFF,
-        0xFF, 0xFF, 0xFF,
-        0xFF, 0x00, 0x00, 0x00, 0x00,
-        0xFF, 0xFF, 0xFF,
-        0xFF, 0x00,
-        0xFF, 0xFF, 0xFF, 0xFF, 0xFF
-    };
-    uint8_t* editorDtorAddr = swqol::FindSig(host, kDtorNewBytes, kDtorNewMask, "editor_destructor");
-    if (!editorDtorAddr) return false;
+    // editor_destructor is now hooked once by the shared `editor_hooks` service.
 
     static const uint8_t kSlerpBytes[] = {
         0x48, 0x8D, 0x93, 0xC0, 0x00, 0x00, 0x00,
@@ -740,15 +720,19 @@ SW_MOD_EXPORT bool SwModInit(const SwModHost* host) {
     }
     g_origUpdateQuat = reinterpret_cast<UpdateQuatFn>(uqTramp);
 
-    // Hook 2: editor_destructor (15-byte non-RIP-relative prologue).
-    void* dtorTramp = nullptr;
-    if (host->api->native->hookInline(host, editorDtorAddr, reinterpret_cast<void*>(&EditorDtorHook),
-                                      kDtorNewBytes, 15, &dtorTramp, &g_hookEditorDtor) != SW_OK ||
-        !dtorTramp) {
-        swqol::Logf(host, "hookInline(editor_destructor) failed");
+    // Hook 2: editor_destructor via shared swqol.editor_hooks service (avoids hookInline collision).
+    if (host->api->structSize < offsetof(SwEngineApi, services) + sizeof(host->api->services) ||
+        !host->api->services || !host->api->services->get) {
+        swqol::Logf(host, "services API unavailable");
         return false;
     }
-    g_origEditorDtor = reinterpret_cast<EditorDtorFn>(dtorTramp);
+    const void* svc = nullptr;
+    if (host->api->services->get(host, SWQOL_EDITOR_HOOKS_SERVICE, SWQOL_EDITOR_HOOKS_VERSION, &svc, nullptr, nullptr) != SW_OK || !svc) {
+        swqol::Logf(host, "swqol.editor_hooks service unavailable (enable editor_hooks mod)");
+        return false;
+    }
+    g_edHooks = static_cast<const SwEditorHooksApi*>(svc);
+    g_edHooks->addDtorCallback(host, &EditorDtorCb, nullptr, &g_cbEditorDtor);
 
     // Create the floating editor overlay image.
     g_canvas.Resize(kPanelW, kPanelH);
@@ -806,10 +790,11 @@ SW_MOD_EXPORT void SwModUnload(void) {
             g_host->api->native->hookRestore(g_host, g_hookUpdateQuat);
             g_hookUpdateQuat = 0;
         }
-        if (g_hookEditorDtor && g_host->api && g_host->api->native && g_host->api->native->hookRestore) {
-            g_host->api->native->hookRestore(g_host, g_hookEditorDtor);
-            g_hookEditorDtor = 0;
+        if (g_edHooks && g_cbEditorDtor) {
+            g_edHooks->removeCallback(g_host, g_cbEditorDtor);
         }
+        g_cbEditorDtor = 0;
+        g_edHooks = nullptr;
         if (g_tickTask && g_host->api && g_host->api->runtime && g_host->api->runtime->cancelTask) {
             g_host->api->runtime->cancelTask(g_host, g_tickTask);
             g_tickTask = 0;
@@ -825,7 +810,6 @@ SW_MOD_EXPORT void SwModUnload(void) {
     }
     g_transform.store(nullptr, std::memory_order_release);
     g_origUpdateQuat = nullptr;
-    g_origEditorDtor = nullptr;
     g_setPlacingFn = nullptr;
     g_host = nullptr;
 }

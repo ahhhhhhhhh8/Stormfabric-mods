@@ -1,9 +1,10 @@
 {
   "id": "physics_tick",
   "name": "Custom Physics Rate",
-  "author": "swqolsuite2 / StormFabric port",
+  "author": "ahhhhhhhhh8",
   "version": "1.0.0",
   "description": "Lets you change physics speed (%) and fixed step rate (Hz). Experimental, single-player only.",
+  "license": "GPL-3.0-only",
   "main": "sf_physics_tick.dll",
   "dependencies": [],
   "native_deps": [],

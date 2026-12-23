@@ -1,0 +1,12 @@
+{
+  "id": "editor_hooks",
+  "name": "Editor Hooks Service",
+  "author": "ahhhhhhhhh8 (port of CircuitButKerbin/sw-qol-suite)",
+  "version": "1.0.0",
+  "description": "Shared service that hooks editor_update and editor_destructor once so multiple editor mods (Paint Picker, Transform Editor, Vehicle File Loader, etc.) can run together without conflicts.",
+  "license": "Apache-2.0 OR MIT",
+  "main": "sf_editor_hooks.dll",
+  "dependencies": [],
+  "native_deps": [],
+  "enabled_by_default": true
+}

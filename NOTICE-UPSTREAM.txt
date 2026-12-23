@@ -1,0 +1,44 @@
+Third-party notices for ported mods
+===================================
+
+This repository contains StormFabric ports of tweaks from these upstream projects:
+
+  * swQolSuite     https://github.com/HvTcCore/swQolSuite
+  * sw-qol-suite   https://github.com/CircuitButKerbin/sw-qol-suite
+                   (a fork of HvTcCore/swQolSuite)
+
+Both upstream projects are Copyright (c) 2024 David Mahany and their contributors,
+dual-licensed under Apache-2.0 OR MIT. The full license texts are shipped next to
+this file as LICENSE-APACHE (LICENSE-UPSTREAM-APACHE in the repo root) and
+LICENSE-MIT (LICENSE-UPSTREAM-MIT in the repo root).
+
+Ported mods from HvTcCore/swQolSuite (Apache-2.0 OR MIT):
+  dev_mode
+  editor_camera_speed
+  editor_placement
+  editor_show_hidden
+  fast_loading_animations
+  fullscreen
+  map_lag
+  microcontroller_size
+  multithreaded_loading
+  property_editor
+  transform_edit
+
+Ported mods from CircuitButKerbin/sw-qol-suite (Apache-2.0 OR MIT):
+  editor_hooks
+  editor_paint
+  mirror_fix
+  vehicle_file
+
+Mods written by ahhhhhhhhh8 (GPL-3.0-only, see LICENSE):
+  creature_zone_bypass
+  debug_physics_cycle
+  freecam
+  logic_tick
+  no_overlays
+  pause_simulation
+  physics_tick
+  slider_multiplier
+  tsunami_magnitude
+  weather_events

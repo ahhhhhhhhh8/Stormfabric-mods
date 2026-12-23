@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: Apache-2.0 OR MIT
+// Copyright (C) 2026 ahhhhhhhhh8
+//
 #pragma once
 // Lightweight reusable RGBA8 bitmap UI panel helper for StormFabric SwImageApi overlays.
 // Zero external fonts or dependencies; crisp integer-scaled 5x7 ASCII font.

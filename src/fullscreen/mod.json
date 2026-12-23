@@ -1,9 +1,10 @@
 {
   "id": "fullscreen",
   "name": "Fullscreen Tweaks",
-  "author": "swqolsuite2 / StormFabric port",
+  "author": "ahhhhhhhhh8 (port of HvTcCore/swQolSuite)",
   "version": "1.0.0",
   "description": "Disables minimize-on-focus-loss/topmost and forces borderless fullscreen.",
+  "license": "Apache-2.0 OR MIT",
   "main": "sf_fullscreen.dll",
   "dependencies": [],
   "native_deps": [],

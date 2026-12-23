@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: GPL-3.0-only
+// Copyright (C) 2026 ahhhhhhhhh8
+//
 // Port of swqolsuite2/src/tweaks/weather_events.rs for StormFabric.
 //
 // Recovers 5 spawn event vtables at load time from MSVC RTTI and verifies each

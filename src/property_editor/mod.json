@@ -1,9 +1,10 @@
 {
   "id": "property_editor",
   "name": "SWRIPE Property Editor",
-  "author": "swqolsuite2 / StormFabric port",
+  "author": "ahhhhhhhhh8 (port of HvTcCore/swQolSuite)",
   "version": "1.0.0",
   "description": "Floating in-editor panel for editing component properties beyond normal slider limits (toggle with F9, Capture Mode with F3). Uses a lock-free VEH + hardware breakpoint on the editor thread.",
+  "license": "Apache-2.0 OR MIT",
   "main": "sf_property_editor.dll",
   "dependencies": [],
   "native_deps": [],

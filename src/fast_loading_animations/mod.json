@@ -1,9 +1,10 @@
 {
   "id": "fast_loading_animations",
   "name": "Fast Loading Animations",
-  "author": "swqolsuite2 / StormFabric port",
+  "author": "ahhhhhhhhh8 (port of HvTcCore/swQolSuite)",
   "version": "1.0.0",
   "description": "Speeds up the main menu loading fade and skips the loading finish bar animation.",
+  "license": "Apache-2.0 OR MIT",
   "main": "sf_fast_loading_animations.dll",
   "dependencies": [],
   "native_deps": [],

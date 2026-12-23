@@ -1,9 +1,10 @@
 {
   "id": "editor_show_hidden",
   "name": "Show Hidden Components",
-  "author": "swqolsuite2 / StormFabric port",
+  "author": "ahhhhhhhhh8 (port of HvTcCore/swQolSuite)",
   "version": "1.0.0",
   "description": "Forces the editor to show components flagged as hidden (reload save to apply).",
+  "license": "Apache-2.0 OR MIT",
   "main": "sf_editor_show_hidden.dll",
   "dependencies": [],
   "native_deps": [],

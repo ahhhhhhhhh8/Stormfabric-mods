@@ -1,0 +1,12 @@
+{
+  "id": "editor_paint",
+  "name": "Editor Paint Picker",
+  "author": "ahhhhhhhhh8 (port of CircuitButKerbin/sw-qol-suite)",
+  "version": "1.0.0",
+  "description": "Floating in-editor paint color picker with RGB sliders, hex input, custom palette (right-click or Shift+click to save), and presets. Toggle with F10.",
+  "license": "Apache-2.0 OR MIT",
+  "main": "sf_editor_paint.dll",
+  "dependencies": ["editor_hooks"],
+  "native_deps": [],
+  "enabled_by_default": true
+}
