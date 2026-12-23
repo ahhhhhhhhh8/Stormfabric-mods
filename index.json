@@ -1,0 +1,262 @@
+{
+  "mods": [
+    {
+      "name": "Megalodon/Kraken Spawn At You",
+      "author": "ahhhhhhhhh8",
+      "description": "Makes megalodon and kraken spawns bypass encounter zone checks and spawn at your position.",
+      "id": "creature_zone_bypass",
+      "version": "1.0.0",
+      "url": "https://github.com/ahhhhhhhhh8/stormfabric-mods/releases/download/v1/creature_zone_bypass-1.0.0.zip",
+      "sha256": "99156acaf5c6a8f7b462a761a8f0cc9e4267cefcfc4fa7dd5f0ff976031012b5",
+      "dependencies": []
+    },
+    {
+      "name": "Full F2 Debug Overlay Cycle",
+      "author": "ahhhhhhhhh8",
+      "description": "Restores F2 cycling through all 4 debug overlays (off, vehicle physics, buoyancy mesh, buoyancy volume).",
+      "id": "debug_physics_cycle",
+      "version": "1.0.0",
+      "url": "https://github.com/ahhhhhhhhh8/stormfabric-mods/releases/download/v1/debug_physics_cycle-1.0.0.zip",
+      "sha256": "85c92fec382b6d90e63d64d0a951e668ce77e22ea1b6b730bf47d73055c98614",
+      "dependencies": []
+    },
+    {
+      "name": "Dev Mode",
+      "author": "ahhhhhhhhh8 (port of HvTcCore/swQolSuite)",
+      "description": "Enables developer tools on the main menu (reload main menu to apply).",
+      "id": "dev_mode",
+      "version": "1.0.0",
+      "url": "https://github.com/ahhhhhhhhh8/stormfabric-mods/releases/download/v1/dev_mode-1.0.0.zip",
+      "sha256": "578ea6ada9f3fb9534ddf4ea1f9598e90e1c796bd7d12835cd0225311849f6e9",
+      "dependencies": []
+    },
+    {
+      "name": "Editor Camera Speed",
+      "author": "ahhhhhhhhh8 (port of HvTcCore/swQolSuite)",
+      "description": "Customizes base editor camera speed and Shift/Ctrl multipliers.",
+      "id": "editor_camera_speed",
+      "version": "1.0.0",
+      "url": "https://github.com/ahhhhhhhhh8/stormfabric-mods/releases/download/v1/editor_camera_speed-1.0.0.zip",
+      "sha256": "143e1f8faeafe1205a98d5ab90d34f691bc7fe15755cd35426b55201aae3a18b",
+      "dependencies": []
+    },
+    {
+      "name": "Editor Hooks Service",
+      "author": "ahhhhhhhhh8 (port of CircuitButKerbin/sw-qol-suite)",
+      "description": "Shared service that hooks editor_update and editor_destructor once so multiple editor mods (Paint Picker, Transform Editor, Vehicle File Loader, etc.) can run together without conflicts.",
+      "id": "editor_hooks",
+      "version": "1.0.0",
+      "url": "https://github.com/ahhhhhhhhh8/stormfabric-mods/releases/download/v1/editor_hooks-1.0.0.zip",
+      "sha256": "7c096ab2a0c3ed10275c82656773cf8441481085a67d924b9d4dc7a06f640373",
+      "dependencies": []
+    },
+    {
+      "name": "Editor Paint Picker",
+      "author": "ahhhhhhhhh8 (port of CircuitButKerbin/sw-qol-suite)",
+      "description": "Floating in-editor paint color picker with RGB sliders, hex input, custom palette (right-click or Shift+click to save), and presets. Toggle with F10.",
+      "id": "editor_paint",
+      "version": "1.0.0",
+      "url": "https://github.com/ahhhhhhhhh8/stormfabric-mods/releases/download/v1/editor_paint-1.0.0.zip",
+      "sha256": "023d3a267184b7cbc58b30c03132cdab93179e6b53fc528133d9ab89cc8c32d0",
+      "dependencies": [
+        "editor_hooks"
+      ]
+    },
+    {
+      "name": "Editor Placement",
+      "author": "ahhhhhhhhh8 (port of HvTcCore/swQolSuite)",
+      "description": "Optionally disable placement support checks and subgrid merge checks in the editor.",
+      "id": "editor_placement",
+      "version": "1.0.0",
+      "url": "https://github.com/ahhhhhhhhh8/stormfabric-mods/releases/download/v1/editor_placement-1.0.0.zip",
+      "sha256": "61427545fc6a4b57b3646443be64d39f14f8dc84d86534309062a711a5755bba",
+      "dependencies": []
+    },
+    {
+      "name": "Show Hidden Components",
+      "author": "ahhhhhhhhh8 (port of HvTcCore/swQolSuite)",
+      "description": "Forces the editor to show components flagged as hidden (reload save to apply).",
+      "id": "editor_show_hidden",
+      "version": "1.0.0",
+      "url": "https://github.com/ahhhhhhhhh8/stormfabric-mods/releases/download/v1/editor_show_hidden-1.0.0.zip",
+      "sha256": "28c3fae75de6d97a5a714b0f28799bedfa4a52d8c2020adaca28683ff1cf4238",
+      "dependencies": []
+    },
+    {
+      "name": "Fast Loading Animations",
+      "author": "ahhhhhhhhh8 (port of HvTcCore/swQolSuite)",
+      "description": "Speeds up the main menu loading fade and skips the loading finish bar animation.",
+      "id": "fast_loading_animations",
+      "version": "1.0.0",
+      "url": "https://github.com/ahhhhhhhhh8/stormfabric-mods/releases/download/v1/fast_loading_animations-1.0.0.zip",
+      "sha256": "b2c3c0199849a271c4a97d74b78f241b0ba9643031efb1dd0c199951c2ef7999",
+      "dependencies": []
+    },
+    {
+      "name": "Freecam",
+      "author": "ahhhhhhhhh8",
+      "description": "Fly the camera in noclip without moving or resetting your character.",
+      "id": "freecam",
+      "version": "1.0.0",
+      "url": "https://github.com/ahhhhhhhhh8/stormfabric-mods/releases/download/v1/freecam-1.0.0.zip",
+      "sha256": "887b72858e9abaea809a672b910128d7b6263aa93531ec09688fce815670dec8",
+      "dependencies": []
+    },
+    {
+      "name": "Fullscreen Tweaks",
+      "author": "ahhhhhhhhh8 (port of HvTcCore/swQolSuite)",
+      "description": "Disables minimize-on-focus-loss/topmost and forces borderless fullscreen.",
+      "id": "fullscreen",
+      "version": "1.0.0",
+      "url": "https://github.com/ahhhhhhhhh8/stormfabric-mods/releases/download/v1/fullscreen-1.0.0.zip",
+      "sha256": "a945a362ee83d67886e481d94e4d9de7fe3fd5702f73ff384d2a5cf3eea8350e",
+      "dependencies": []
+    },
+    {
+      "name": "Custom Logic Tick Rate",
+      "author": "ahhhhhhhhh8",
+      "description": "Lets you change the minimum interval between logic ticks (vanilla is 16 ms).",
+      "id": "logic_tick",
+      "version": "1.0.0",
+      "url": "https://github.com/ahhhhhhhhh8/stormfabric-mods/releases/download/v1/logic_tick-1.0.0.zip",
+      "sha256": "6535c48b31803439169655dc554980652b2b91faf5f4f5d09c68e22de3de6afe",
+      "dependencies": []
+    },
+    {
+      "name": "Map Lag Fix",
+      "author": "ahhhhhhhhh8 (port of HvTcCore/swQolSuite)",
+      "description": "Reduces or removes the artificial Sleep(10) delay in map screen rendering.",
+      "id": "map_lag",
+      "version": "1.0.0",
+      "url": "https://github.com/ahhhhhhhhh8/stormfabric-mods/releases/download/v1/map_lag-1.0.0.zip",
+      "sha256": "3205d3d4c9cdf65ab5bc728bcc75cda33ffcc1fa1b396587d9e230f10b0001d5",
+      "dependencies": []
+    },
+    {
+      "name": "Unlock Microcontroller Size",
+      "author": "ahhhhhhhhh8 (port of HvTcCore/swQolSuite)",
+      "description": "Raises the width/length size slider bounds in the microcontroller editor (vanilla is 1..6).",
+      "id": "microcontroller_size",
+      "version": "1.0.0",
+      "url": "https://github.com/ahhhhhhhhh8/stormfabric-mods/releases/download/v1/microcontroller_size-1.0.0.zip",
+      "sha256": "412a1e6080da4ba3cfd856bc667d3c802f5ece1f248498f0c6061d931fe8f826",
+      "dependencies": []
+    },
+    {
+      "name": "Mirror Fix",
+      "author": "ahhhhhhhhh8 (port of CircuitButKerbin/sw-qol-suite)",
+      "description": "Fixes symmetry placement and selection tool mirroring for XML-edited (skewed) components so they flip properly along the world axis.",
+      "id": "mirror_fix",
+      "version": "1.0.0",
+      "url": "https://github.com/ahhhhhhhhh8/stormfabric-mods/releases/download/v1/mirror_fix-1.0.0.zip",
+      "sha256": "4ad95106177bc61b66a6c457637c15d1c6ff60297317524503c9d3d7e24dcd39",
+      "dependencies": []
+    },
+    {
+      "name": "Multithreaded Loading",
+      "author": "ahhhhhhhhh8 (port of HvTcCore/swQolSuite)",
+      "description": "Splits asset loading into a separate thread to reduce world load times. Experimental.",
+      "id": "multithreaded_loading",
+      "version": "1.0.0",
+      "url": "https://github.com/ahhhhhhhhh8/stormfabric-mods/releases/download/v1/multithreaded_loading-1.0.0.zip",
+      "sha256": "24023c9ac2f692fc71824fd7aebe9614ec2a73e24e5f4be85fa10cb13b502d29",
+      "dependencies": []
+    },
+    {
+      "name": "No Overlays",
+      "author": "ahhhhhhhhh8",
+      "description": "Removes the grayscale low-health overlay and radiation overlay. Individual toggles for each effect.",
+      "id": "no_overlays",
+      "version": "1.0.1",
+      "url": "https://github.com/ahhhhhhhhh8/stormfabric-mods/releases/download/v1/no_overlays-1.0.1.zip",
+      "sha256": "dd6efce6e36d35406ae9ae020c1b90934e199d449c35ee504fbaa0cef1c95be3",
+      "dependencies": []
+    },
+    {
+      "name": "Pause Scene",
+      "author": "ahhhhhhhhh8",
+      "description": "Freezes the whole scene using the game's own debug \"scene paused\" event. Noclip keeps working while paused. Single-player only. Also provides the shared UI event queue hook for Weather Events.",
+      "id": "pause_simulation",
+      "version": "1.0.0",
+      "url": "https://github.com/ahhhhhhhhh8/stormfabric-mods/releases/download/v1/pause_simulation-1.0.0.zip",
+      "sha256": "0b91907fd61dcb338a0f008fd2c98e6a72086e403b6a5d1989eaee1456ba5c4e",
+      "dependencies": []
+    },
+    {
+      "name": "Custom Physics Rate",
+      "author": "ahhhhhhhhh8",
+      "description": "Lets you change physics speed (%) and fixed step rate (Hz). Experimental, single-player only.",
+      "id": "physics_tick",
+      "version": "1.0.0",
+      "url": "https://github.com/ahhhhhhhhh8/stormfabric-mods/releases/download/v1/physics_tick-1.0.0.zip",
+      "sha256": "09f42d709e39d3168fec7c3efea07979ada084c44e49ed62ce276f03ea3e7f22",
+      "dependencies": []
+    },
+    {
+      "name": "SWRIPE Property Editor",
+      "author": "ahhhhhhhhh8 (port of HvTcCore/swQolSuite)",
+      "description": "Floating in-editor panel for editing component properties beyond normal slider limits (toggle with F9, Capture Mode with F3). Uses a lock-free VEH + hardware breakpoint on the editor thread.",
+      "id": "property_editor",
+      "version": "1.0.0",
+      "url": "https://github.com/ahhhhhhhhh8/stormfabric-mods/releases/download/v1/property_editor-1.0.0.zip",
+      "sha256": "d6c4594bfe64ec1561fc7e87c0892a89e465c95b91b185b70ab511a0464441fd",
+      "dependencies": []
+    },
+    {
+      "name": "Slider Max Multiplier",
+      "author": "ahhhhhhhhh8",
+      "description": "Multiplies the maximum of standard in-game sliders so they can go past their normal limit.",
+      "id": "slider_multiplier",
+      "version": "1.0.0",
+      "url": "https://github.com/ahhhhhhhhh8/stormfabric-mods/releases/download/v1/slider_multiplier-1.0.0.zip",
+      "sha256": "65a457fe5cf5c4b42bd69ce76bf2bc76c0d6ad92662249887b3ca39bb2333c24",
+      "dependencies": []
+    },
+    {
+      "name": "Placement Transform Editor",
+      "author": "ahhhhhhhhh8 (port of HvTcCore/swQolSuite)",
+      "description": "Floating in-editor 3x3 rotation matrix panel (toggle with F8). Supports typing, -/+ buttons, Numpad 1-9 (Alt to decrement), Numpad 0 reset, and Shift+Ctrl+Click eyedrop.",
+      "id": "transform_edit",
+      "version": "1.0.0",
+      "url": "https://github.com/ahhhhhhhhh8/stormfabric-mods/releases/download/v1/transform_edit-1.0.0.zip",
+      "sha256": "85e72055cf5e8776a1c73b1063c4a8c1fce52b14675cbe1f782f6a8a2cec9b0a",
+      "dependencies": [
+        "editor_hooks"
+      ]
+    },
+    {
+      "name": "Tsunami Magnitude Multiplier",
+      "author": "ahhhhhhhhh8",
+      "description": "Multiplies the magnitude, scale cap, and ramp speed of tsunamis spawned via spawnTsunami.",
+      "id": "tsunami_magnitude",
+      "version": "1.0.0",
+      "url": "https://github.com/ahhhhhhhhh8/stormfabric-mods/releases/download/v1/tsunami_magnitude-1.0.0.zip",
+      "sha256": "7e61e4808794fd1682b5c0de00025e4955092fca635183d80e6191d49e412db7",
+      "dependencies": []
+    },
+    {
+      "name": "Vehicle File Loader",
+      "author": "ahhhhhhhhh8 (port of CircuitButKerbin/sw-qol-suite)",
+      "description": "Load or import a vehicle .xml from anywhere on disk directly into the workbench or selection tool. Toggle floating buttons with F7.",
+      "id": "vehicle_file",
+      "version": "1.0.0",
+      "url": "https://github.com/ahhhhhhhhh8/stormfabric-mods/releases/download/v1/vehicle_file-1.0.0.zip",
+      "sha256": "a6cff0f5a9692d2ec70fe943b147062669d7cb406c4192f5acd5836860d1e9ee",
+      "dependencies": [
+        "editor_hooks"
+      ]
+    },
+    {
+      "name": "Weather & Creature Events",
+      "author": "ahhhhhhhhh8",
+      "description": "Triggers the game's built-in spawn actions for Tornado, Meteor, Whirlpool, Megalodon, and Kraken ~1km ahead of your camera. Single-player only. Requires Pause Scene.",
+      "id": "weather_events",
+      "version": "1.0.0",
+      "url": "https://github.com/ahhhhhhhhh8/stormfabric-mods/releases/download/v1/weather_events-1.0.0.zip",
+      "sha256": "a99ab58b0448bc1af39dca346add9409fe0cfbf149a6ee6e49902a214e9a3dae",
+      "dependencies": [
+        "pause_simulation"
+      ]
+    }
+  ]
+}
